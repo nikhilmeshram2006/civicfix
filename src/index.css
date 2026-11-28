@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+  --color-bg: #F5F5F7;
+  --color-surface: #FFFFFF;
+  --color-ink: #172033;
+  --color-accent: #16865C;
+  --color-accent-hover: #126E4B;
+  --color-surface-alt: #E8EDF4;
+  --color-success-bg: #DCECE3;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F5F5F7;
+    color: #172033;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #F5F5F7;
+    color: #172033;
+  }
+}
+
+/* Keep Leaflet map layers cleanly below sticky navbars and modals */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 0 !important;
+  border-radius: 0.75rem;
+}
+
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 10 !important;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(4px);
+}
+
+.civicfix-pin {
+  background: transparent;
+  border: none;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 14px !important;
+  box-shadow: 0 10px 30px rgba(23, 32, 51, 0.14) !important;
+  padding: 2px !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px !important;
+}

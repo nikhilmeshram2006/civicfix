@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="36" viewBox="0 0 140 36" fill="none">
+  <rect x="2" y="2" width="32" height="32" rx="9" fill="#16865C" />
+  <path
+    d="M18 9.5C13.858 9.5 10.5 12.858 10.5 17C10.5 22.35 16.95 27.2 17.42 27.54C17.76 27.79 18.24 27.79 18.58 27.54C19.05 27.2 25.5 22.35 25.5 17C25.5 12.858 22.142 9.5 18 9.5Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M15.4 16.9L17.2 18.7L21 14.9"
+    stroke="#16865C"
+    stroke-width="2.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text
+    x="44"
+    y="24"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="20"
+    font-weight="700"
+    letter-spacing="-0.03em"
+    fill="#172033"
+  >
+    CivicFix
+  </text>
+</svg>

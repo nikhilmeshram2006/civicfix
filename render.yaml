@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: civicfix
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: VITE_CONSOLE_PATH
+        sync: false
+      - key: VITE_GOV_PATH
+        sync: false
+      - key: CONSOLE_EMAIL
+        sync: false
+      - key: CONSOLE_USERNAME
+        sync: false
+      - key: CONSOLE_PASSWORD
+        sync: false
+      - key: CONSOLE_ALLOWLIST
+        sync: false
+      - key: GOV_SEED_EMAIL
+        sync: false
+      - key: GOV_SEED_PASSWORD
+        sync: false
+      - key: GOV_ALLOWLIST
+        sync: false
