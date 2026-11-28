@@ -1,5 +1,7 @@
 # CivicFix — Report Problems. Improve Communities.
 
+**Live App (Deployed with Embarko):** https://civicfix-app.embarko.app
+
 CivicFix is an India-wide civic issue reporting and transparent tracking platform connecting citizens with local civic infrastructure tracking. Built with React, Vite, Tailwind CSS, Leaflet + OpenStreetMap, Recharts, and a standalone Node.js real-time persistence engine (with optional Supabase support).
 
 > **Important distinction:** CivicFix is an independent civic reporting platform. Submitting a report to CivicFix does not automatically file an official grievance with a municipal corporation or government department.
